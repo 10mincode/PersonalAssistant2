@@ -11,7 +11,6 @@ import threading
 from time import sleep
 import tkinter as tk
 # Configure the Generative AI model
-genai.configure(api_key="AIzaSyCuJLbDY2AfIZWfntTRVMQPfGsymI67mrY")
 model = genai.GenerativeModel('gemini-1.5-flash')
 reminders = []
 
